@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Conversor de Recetas</string>
+    <string name="ingredients_hint">Ingresa ingredientes (separados por comas)</string>
+    <string name="submit_button">Obtener Receta</string>
+    <string name="default_recipe">Tu receta aparecerá aquí</string>
+    <string name="no_recipe">No se encontró receta para esos ingredientes</string>
+    <string name="image_description">Imagen decorativa de receta</string>
+</resources>
