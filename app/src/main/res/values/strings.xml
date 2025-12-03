@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Buscador de Recetas</string>
+    <string name="image_description">Imagen de chef</string>
+    <string name="ingredients_hint">Ingresa ingredientes separados por comas (ej. tomate, lechuga)</string>
+    <string name="submit_button">Buscar Receta</string>
+    <string name="recipe_placeholder">La receta aparecerá aquí</string>
+    <string name="error_message">Ingresa al menos un ingrediente</string>
+</resources>

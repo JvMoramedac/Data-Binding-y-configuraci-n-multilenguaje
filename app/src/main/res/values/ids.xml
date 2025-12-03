@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="et_Ingredients" type="id">6ingredientes</item>
+    <item name="tv_recipe" type="id">recipe</item>
+    <item name="btn_find_recipe" type="id">find</item>
+</resources>
